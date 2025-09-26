@@ -43,7 +43,7 @@ void random(int randome[])
 
   for (int i = 0; i < 20; i++) {
     randome[i] = rand() % 31;
-    printf("%d", rand() % 31);
+    printf("%d", randome[i])
   }
 }
 
