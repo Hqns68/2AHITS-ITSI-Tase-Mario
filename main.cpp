@@ -37,14 +37,15 @@ void printsecond(char s[])
     }
 }
 
-void printreverse(char s[])
+void printreverse(char s[], int counter = 0)
 {
     int k = 0;
     int kk = 0;
+
   
     while(s[k]!= '\0')
     {
-  
+    counter += 1;
 
       
         while (s[kk] > -1)
