@@ -13,7 +13,7 @@ int main(void)
 {
 
 
-    char orihinal[] ="Hallo";
+    char orihinal[] ="Hallo"; 
     char nochdazu[]= "Welt";
     
 
